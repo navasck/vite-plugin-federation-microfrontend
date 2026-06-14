@@ -1,0 +1,14 @@
+{
+  "name": "@mfe/auth",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "vite --port 4173",
+    "build": "tsc --project tsconfig.json && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@mfe/configs": "file:../../packages/configs",
+    "@mfe/ui": "file:../../packages/ui"
+  }
+}

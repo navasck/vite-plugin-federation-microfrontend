@@ -1,0 +1,16 @@
+{
+  "name": "@mfe/host",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "vite --port 4170",
+    "build": "tsc --project tsconfig.json && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@mfe/ui": "file:../../packages/ui",
+    "@mfe/hooks": "file:../../packages/hooks",
+    "@mfe/utils": "file:../../packages/utils",
+    "@mfe/configs": "file:../../packages/configs"
+  }
+}

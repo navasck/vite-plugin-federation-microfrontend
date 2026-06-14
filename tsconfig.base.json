@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "useDefineForClassFields": true,
+    "lib": ["DOM", "DOM.Iterable", "ES2020"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "types": ["vite/client"],
+    "noEmit": true,
+    "paths": {
+      "@mfe/ui": ["./packages/ui/src"],
+      "@mfe/hooks": ["./packages/hooks/src"],
+      "@mfe/utils": ["./packages/utils/src"],
+      "@mfe/configs": ["./packages/configs/src"]
+    }
+  }
+}
